@@ -4963,18 +4963,18 @@ body .pbmit-ihbox.pbmit-ihbox-style-12 .vc_general.vc_btn3 {
 .header-style-6{
     position: relative;
 }
-.header-style-6::after{
+/* .header-style-6::after{
     position: absolute;
     content: "";
     width: 85px;
     height: 100%;
     background-color: #fff;
     left: 0;
-    top: 0;
+    top: 12px;
     z-index: 1;
-}
+} */
 .header-style-6 .site-header-menu{
-    padding: 0 65px ;
+    /* padding: 0 65px ; */
 }
 .header-style-6 .site-header-menu .site-branding{
     margin-right: 70px;
@@ -6749,5 +6749,5 @@ ul.list-group.list-group-borderless {
 .header-border {
     height: 12px; 
     background: #156bc1;
-    margin: 0 -15px;
+    margin: 0 -15px; 
 }

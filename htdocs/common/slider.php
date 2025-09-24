@@ -1,4 +1,4 @@
-<ul class="pbmit-social-links">
+<!-- <ul class="pbmit-social-links">
 <li class="pbmit-social-li pbmit-social-facebook ">
    <a href="https://www.facebook.com/100529648893293/posts/100545678891690/?app=fbl" target="_blank"><span>
       <i class="pbmit-base-icon-facebook-squared"></i></span>
@@ -19,7 +19,7 @@
       <i class="pbmit-base-icon-instagram"></i></span>
    </a>
 </li>
-</ul>
+</ul> -->
 <rs-module-wrap id="rev_slider_6_wrapper" data-alias="slider-demo-6" data-source="gallery" style="visibility:hidden;background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
 <rs-module id="rev_slider_6" style="" data-version="6.5.25">
    <rs-slides>
@@ -36,7 +36,7 @@
             data-frame_1="sp:1000;"
             data-frame_999="o:0;st:w;sR:8700;"
             style="z-index:8;"
-         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="890" data-lazyload="revolution/images/slider-6-a.jpg" data-no-retina> 
+         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="870" data-lazyload="revolution/images/slider-6-a.jpg" data-no-retina> 
          </rs-layer>
          <rs-layer
             id="slider-3-slide-4-layer-2" 
@@ -92,7 +92,7 @@
             data-frame_1="sp:1000;"
             data-frame_999="o:0;st:w;sR:8700;"
             style="z-index:8;"
-         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="890" data-lazyload="revolution/images/slider-6-b.jpg" data-no-retina> 
+         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="870" data-lazyload="revolution/images/slider-6-b.jpg" data-no-retina> 
          </rs-layer>
          <rs-layer
             id="slider-3-slide-5-layer-2" 
@@ -149,7 +149,7 @@
             data-frame_1="sp:1000;"
             data-frame_999="o:0;st:w;sR:8700;"
             style="z-index:8;"
-         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="890" data-lazyload="revolution/images/slider-6-a.jpg" data-no-retina> 
+         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="870" data-lazyload="revolution/images/slider-6-a.jpg" data-no-retina> 
          </rs-layer>
          <rs-layer
             id="slider-3-slide-4-layer-2" 
@@ -206,7 +206,7 @@
             data-frame_1="sp:1000;"
             data-frame_999="o:0;st:w;sR:8700;"
             style="z-index:8;"
-         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="890" data-lazyload="revolution/images/slider-6-b.jpg" data-no-retina> 
+         ><img src="revolution/images/dummy.png" alt="" class="tp-rs-img rs-lazyload" width="1020" height="870" data-lazyload="revolution/images/slider-6-b.jpg" data-no-retina> 
          </rs-layer>
          <rs-layer
             id="slider-3-slide-5-layer-2" 
